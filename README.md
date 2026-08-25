@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[assets/logo.png](https://cdn.mo3izo-tech.tk/images/1787360434254-qsdqsd.png)" width="120" height="120" alt="MT Telegram Upload Manager Logo" />
+  <img src="https://cdn.mo3izo-tech.tk/images/1787360434254-qsdqsd.png" width="120" height="120" alt="MT Telegram Upload Manager Logo" />
 </p>
 
 <h1 align="center">MT Telegram Upload Manager</h1>
