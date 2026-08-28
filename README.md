@@ -65,7 +65,7 @@ Download the ready-to-run Windows version from [GitHub Releases](https://github.
 | **System Memory (RAM)** | 2 GB RAM | 4 GB+ RAM |
 | **Free Storage Space** | 250 MB Free Space | 1 GB+ SSD Storage |
 | **WebView Engine** | Microsoft Edge WebView2 (Pre-installed on Windows 10/11) | Microsoft Edge WebView2 (Up to date) |
-| **Network** | Broadband Connection | Optimized Network Speed can reach above 50Mbps if you're lucky. |
+| **Network** | Broadband Connection | High-Speed Fibre / Broadband (50 Mbps+) |
 
 ---
 
@@ -75,13 +75,13 @@ Verify the authenticity and integrity of your downloaded files using SHA-256:
 
 ```text
 # Windows Setup Installer:
-18fc98645d90c9324fdec91c452a05d635bd6240d5c844d23eb577d3063650a6  MT-Telegram-Upload-Manager-v1.0.0-Setup.exe
+181fac1b3ee556046de5f306966525696c9caca2a37cf5906b631fb6a1a2a133  MT-Telegram-Upload-Manager-v1.0.0-Setup.exe
 
 # Portable ZIP Archive:
-89c8cc9c54f10cc49f6303a40c8ef5ffbaa3c11964adbaee6b20f02aa9ae35c6  MT-Telegram-Upload-Manager-v1.0.0-Windows-Portable.zip
+77b33c96907c577358edacaa582373d3ddc1bb3f9d7f2863a4316dd075863517  MT-Telegram-Upload-Manager-v1.0.0-Windows-Portable.zip
 
 # Standalone Executable:
-a3b9f67ee0747e67cc3795ed10eff0a059a15e568e07ce5d2f759418fda9bfeb  MT-Telegram-Upload-Manager.exe
+c2706e05c79db9ea5c390c9f50e41040479dc3cb31e323ea0565a4c3b5124510  MT-Telegram-Upload-Manager.exe
 ```
 
 #### Verification in PowerShell:
@@ -100,7 +100,6 @@ If this software saves you money on cloud storage subscriptions or makes your wo
 | :--- | :--- | :--- |
 | ☕ **Ko-fi** | Credit Card, Apple Pay, Google Pay, PayPal | [**Donate on Ko-fi**](https://ko-fi.com/N1H625INXJ) |
 | 💵 **PayPal** | Direct Email Transfer | `contact@mo3izo-tech.tk` |
-| 🌐 **Wise** | Direct Wise Pay | [**Pay via Wise**](https://wise.com/pay/me/mouatazs2) |
 | 💳 **RedotPay** | RedotPay ID Transfer | `1675266196` |
 
 ---
