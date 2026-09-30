@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/Mouataz86/mt-telegram-upload-manager/releases"><img src="https://img.shields.io/github/v/release/Mouataz86/mt-telegram-upload-manager?style=for-the-badge&color=3b82f6" alt="Release"></a>
   <a href="https://ko-fi.com/N1H625INXJ"><img src="https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
-  <a href="https://dev.mo3izo-tech.tk"><img src="https://img.shields.io/badge/Developer-MO3IZO-blueviolet?style=for-the-badge" alt="Developer"></a>
+  <a href="https://dev.mo3izo-tech.win"><img src="https://img.shields.io/badge/Developer-MO3IZO-blueviolet?style=for-the-badge" alt="Developer"></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=for-the-badge&logo=windows" alt="Platform">
   <img src="https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge" alt="License">
 </p>
@@ -99,7 +99,7 @@ If this software saves you money on cloud storage subscriptions or makes your wo
 | Platform / Method | Details | Link |
 | :--- | :--- | :--- |
 | ☕ **Ko-fi** | Credit Card, Apple Pay, Google Pay, PayPal | [**Donate on Ko-fi**](https://ko-fi.com/N1H625INXJ) |
-| 💵 **PayPal** | Direct Email Transfer | `contact@mo3izo-tech.tk` |
+| 💵 **PayPal** | Direct Email Transfer | `contact@mo3izo-tech.win` |
 | 💳 **RedotPay** | RedotPay ID Transfer | `1675266196` |
 
 ---
@@ -110,7 +110,7 @@ If this software saves you money on cloud storage subscriptions or makes your wo
 ## 👨‍💻 Developer Details
 
 - **Developer**: **MO3IZO**
-- **Website**: [https://dev.mo3izo-tech.tk](https://dev.mo3izo-tech.tk)
+- **Website**: [https://dev.mo3izo-tech.tk](https://dev.mo3izo-tech.win)
 - **Official Releases**: [https://github.com/Mouataz86/mt-telegram-upload-manager/releases](https://github.com/Mouataz86/mt-telegram-upload-manager/releases)
 
 ---
